@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep03",
+ "order": 3,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Commander au café",
+ "titleAr": "الطلب في القهوة",
+ "durationSeconds": 1065.75,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23262243,
+   "sha256": "6816610b4723c70488f9324afc40df928166806887b2f6c9794edad04b657c58",
+   "durationSeconds": 1065.75
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18829269,
+   "sha256": "bddeadc5e0a30c9a7aa7b0a644905fb4ccd08b9cd45b8dc87c6c4d2a15ee3cbb",
+   "durationSeconds": 1065.771
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11459760,
+   "sha256": "2d4799b809a467b19d97faef94ecfb4fb8944fd5e8cc7dd79ecd00bb536c29a6",
+   "durationSeconds": 1065.771
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 236,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 236,
+  "ver": "d5b57c9b",
+  "prefix": "fr-a1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 21759,
+ "arVttSha256": "463e55466f25051ad0060b5b924a921d5b50fb319a74e9cce878fd35f70dd35d",
+ "arabicLatinLines": []
+}

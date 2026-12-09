@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep02",
+ "order": 2,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Faire les courses",
+ "titleAr": "شرا حاجات للشقة",
+ "durationSeconds": 1037.14,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22885513,
+   "sha256": "674f7bc9c39e53351734d868751e3b63c4819ec6b1a9dd4376a8c68c640cc8e9",
+   "durationSeconds": 1037.14
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18488516,
+   "sha256": "32120cc6f120029277b7a1c0872b58c8313b3d49495d4345f00486a13a5c7fa2",
+   "durationSeconds": 1037.141
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11201478,
+   "sha256": "f2da3bf3e5d602c11bf24e5380c383e5acbebd75a51b34567a04e53bd2fc5b6a",
+   "durationSeconds": 1037.141
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 225,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 225,
+  "ver": "2b9c3fda",
+  "prefix": "fr-a1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 20601,
+ "arVttSha256": "589e0e9c112c598ec6dba653a73a82a694d95ec96971df364453885bb8b90084",
+ "arabicLatinLines": []
+}

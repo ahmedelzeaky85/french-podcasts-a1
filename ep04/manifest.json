@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep04",
+ "order": 4,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Chez le médecin",
+ "titleAr": "عند الدكتور",
+ "durationSeconds": 1167.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25550061,
+   "sha256": "a9adae06a4c08bc3d1b904a4f5da7ab1de9fec3930b7b6dcafa62f13f254cc39",
+   "durationSeconds": 1167.25
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20634555,
+   "sha256": "a9cdb44e0f9ec7f49acdd10b610ea7335166de5fc8b2257822641440d8a0a4fd",
+   "durationSeconds": 1167.275
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12595972,
+   "sha256": "52aaf4a5564b1657b585ec3f1170f9efe5723ecd0c9fec20cd20ca6a0f12d12d",
+   "durationSeconds": 1167.275
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 247,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 247,
+  "ver": "438cabbb",
+  "prefix": "fr-a1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 23232,
+ "arVttSha256": "f3ec0b3ba39d5584a6ab0467d40419de936316add75a21fba624d22809101ea4",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep05",
+ "order": 5,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Se déplacer au Caire",
+ "titleAr": "التحرّك في القاهرة",
+ "durationSeconds": 1163.6,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25671651,
+   "sha256": "fe7519053d318ea5b5e37e6c128ad32fdc8d39d41b86dc722bef0947459cdb28",
+   "durationSeconds": 1163.6
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20655932,
+   "sha256": "837802b50439e802815fd2070881af94992c4f1e2bdb35f2c156a37e3e32b156",
+   "durationSeconds": 1163.605
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12581403,
+   "sha256": "878a0d4e54b7a11a29fbeb0c76464daa0703bed14f4cce77ef1b41e942e46d29",
+   "durationSeconds": 1163.605
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 244,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 244,
+  "ver": "3350808e",
+  "prefix": "fr-a1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 22948,
+ "arVttSha256": "135e5cffae416dc363a3d8cf30bc62b1cb7cdb6fe1dcdd75c8f19a57d06f7395",
+ "arabicLatinLines": []
+}

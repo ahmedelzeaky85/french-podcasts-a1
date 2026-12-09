@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep01",
+ "order": 1,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Les nouveaux voisins",
+ "titleAr": "الجيران الجدد",
+ "durationSeconds": 1049.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23832518,
+   "sha256": "a05db8fd7fd4862266b81905ecaf02b6b9fe0af1a101fcd23dde4a8263ca8c93",
+   "durationSeconds": 1049.81
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19147839,
+   "sha256": "d18b33c245a1a042ee31cc8555890f6f1749a3e1054dfb9ea3dc0f63532532d5",
+   "durationSeconds": 1049.813
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11513502,
+   "sha256": "761cc52d2d628271e82182a5edc3fe4cc9c36e07470fbefc53f063979bf5da30",
+   "durationSeconds": 1049.813
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 219,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 219,
+  "ver": "bee466ae",
+  "prefix": "fr-a1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 21213,
+ "arVttSha256": "a84823f74e431d9b63c889ef057dacf47503ea30fe167162f754686cc82c04fd",
+ "arabicLatinLines": []
+}
