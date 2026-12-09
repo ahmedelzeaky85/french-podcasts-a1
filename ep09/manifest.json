@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep09",
+ "order": 9,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Le cours de français",
+ "titleAr": "كورس الفرنساوي",
+ "durationSeconds": 932.733,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20803051,
+   "sha256": "7bde93870acca5ea8a73b46ff90390677f3b904e051bbc01fd01e9683782c605",
+   "durationSeconds": 932.733
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16714524,
+   "sha256": "0e4774851be7ed4fb29bffeb368a2fd4872e7f2c8f01294821b8098dfae7507d",
+   "durationSeconds": 932.733
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10077166,
+   "sha256": "26720bdd7b0c36c57be500e7ade8cad964fc3d9ef21021312c13e4326be1eb50",
+   "durationSeconds": 932.733
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 208,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 208,
+  "ver": "d6bf169a",
+  "prefix": "fr-a1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 20482,
+ "arVttSha256": "5e8fd179fa5a9d08336c2acf25ea33751baaa07b870db3dcebf197a8ddbd9db0",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep10",
+ "order": 10,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Le déménagement",
+ "titleAr": "النقل للشقة الجديدة",
+ "durationSeconds": 954.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21687902,
+   "sha256": "2c1d17b1025a128ddb3b59b6c024172ff389cf7f213e3a3c996ef3dc01a14939",
+   "durationSeconds": 954.25
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17252679,
+   "sha256": "d2e512b67beb252878ff5fabd65633ffea147d1a29f19f01df5b5c0628873fd9",
+   "durationSeconds": 954.283
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10392873,
+   "sha256": "9bd4fc321bc3887b426a160fba9bb0b4b1978861f81859853bb49c93845cf44d",
+   "durationSeconds": 954.283
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 221,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 221,
+  "ver": "7204d932",
+  "prefix": "fr-a1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 20269,
+ "arVttSha256": "305b143389553060086b8ca6dc2e93049bf755a530493e9807a0f5abaa0c9696",
+ "arabicLatinLines": []
+}

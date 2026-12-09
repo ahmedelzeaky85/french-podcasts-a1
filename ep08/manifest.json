@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep08",
+ "order": 8,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Une fête d'anniversaire",
+ "titleAr": "حفلة عيد ميلاد",
+ "durationSeconds": 1167.08,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25167327,
+   "sha256": "a72bd27585b0cd1882c191e260e6f35d4df474d904aa2ce1781299d64ebf95ae",
+   "durationSeconds": 1167.08
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20411355,
+   "sha256": "e655812962ce50e404edf8bfdd9547511df4c1f2708a26ea7c589c818a475156",
+   "durationSeconds": 1167.104
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12442327,
+   "sha256": "c5b8fde4572ca0fb59655e32ab6f2698f7f0deb8e3154a15948a2ae382937822",
+   "durationSeconds": 1167.104
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 260,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 260,
+  "ver": "de4b53a3",
+  "prefix": "fr-a1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 24016,
+ "arVttSha256": "400beff03e519cfa72ea065ee9d7cfe07bbd55588446c5016b5d0a08ce4505ff",
+ "arabicLatinLines": []
+}

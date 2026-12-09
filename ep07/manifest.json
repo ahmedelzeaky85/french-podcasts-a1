@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep07",
+ "order": 7,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Un jour de pluie",
+ "titleAr": "يوم مطير",
+ "durationSeconds": 1158.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25546218,
+   "sha256": "1893ac46ce6423d9376339cafab5c80c4c39c00e02bd577def5f881b529796f7",
+   "durationSeconds": 1158.25
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20558517,
+   "sha256": "a9438142697fdcd1937efd05c52350eb2a24a9cc38e840e2af13863a6eac200f",
+   "durationSeconds": 1158.272
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12486554,
+   "sha256": "ef20efb761c2ea74799788fc39b9c732a0e0746a24a1bff4e6cf16ffea832d43",
+   "durationSeconds": 1158.272
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 259,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 259,
+  "ver": "2a16f4f7",
+  "prefix": "fr-a1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 23440,
+ "arVttSha256": "e5749d6f0c77515dc74b2701568daa10ccfd13fa854ab4aa8ad5390a4763501f",
+ "arabicLatinLines": []
+}

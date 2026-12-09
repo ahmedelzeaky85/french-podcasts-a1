@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep06",
+ "order": 6,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Un déjeuner de famille",
+ "titleAr": "غدا عائلي",
+ "durationSeconds": 1172.04,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24995576,
+   "sha256": "edc0a7fb1e92651309da5ab9414bf40266f42d698a701d257e309a41e09ef678",
+   "durationSeconds": 1172.04
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20379878,
+   "sha256": "5aa537caad3bb5bf59ac839edd284641deda70a0cacbeaaa603a994e58d704b6",
+   "durationSeconds": 1172.053
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12490247,
+   "sha256": "9f8e110bb9ffa1454727b885137f6cfc9a4c59795d8458d664f6b69d64692afc",
+   "durationSeconds": 1172.053
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 256,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 256,
+  "ver": "a4043ab3",
+  "prefix": "fr-a1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 23334,
+ "arVttSha256": "d71588e6133729717c5b190d88159c95d569a2e49b996582713b16e294a023b2",
+ "arabicLatinLines": []
+}
