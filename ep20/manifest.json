@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep20",
+ "order": 20,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Révision A1 : votre parcours",
+ "titleAr": "مراجعة A1: رحلتك",
+ "durationSeconds": 1172.17,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25314751,
+   "sha256": "56fdab51b04d08e010a248b68763a987db322ed644d3a2377e517468e1666297",
+   "durationSeconds": 1172.17
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19926111,
+   "sha256": "6a157d1079761cae2b4bef527dd3c00d66437f834fac94f975ce1e6eb3496e47",
+   "durationSeconds": 1172.181
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11840818,
+   "sha256": "eb087ca2548996ae06f66856b7ae62a1eb3b0d10e0a492648a45d77a0ee9e82a",
+   "durationSeconds": 1172.181
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "ef9ba579",
+  "prefix": "fr-a1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 21261,
+ "arVttSha256": "e38390f07272a21791f94888978e03c062110c2bf3d974fd5422cfb15cb25eb4",
+ "arabicLatinLines": []
+}

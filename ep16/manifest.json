@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep16",
+ "order": 16,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Le marché du week-end",
+ "titleAr": "سوق الويك إند",
+ "durationSeconds": 1116.8,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24038262,
+   "sha256": "f41496aa6c54f8e36fcb6b79387a754e5dbe82673be7c310dfc6937f7891d5e5",
+   "durationSeconds": 1116.8
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18984747,
+   "sha256": "20c7b45fb38c1f38823cee840e49989012978b6eed505bb819f9188c48764f52",
+   "durationSeconds": 1116.8
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11312743,
+   "sha256": "b1f7d0435672a30a6c247a79040b43e8fce4736acc17bc776ff4ff7b88e47173",
+   "durationSeconds": 1116.8
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 223,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 223,
+  "ver": "45602b78",
+  "prefix": "fr-a1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 21587,
+ "arVttSha256": "05ea1d7913c820a62c6b855fe8978c6ebbe177b0bdabd2e6226a41044913478c",
+ "arabicLatinLines": []
+}

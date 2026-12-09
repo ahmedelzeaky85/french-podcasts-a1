@@ -1,0 +1,608 @@
+{
+ "language": "fr",
+ "level": "A1",
+ "kind": "podcast",
+ "count": 20,
+ "episodes": [
+  {
+   "id": "fr-a1-ep01",
+   "order": 1,
+   "durationSeconds": 1049.81,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 23832518,
+     "sha256": "a05db8fd7fd4862266b81905ecaf02b6b9fe0af1a101fcd23dde4a8263ca8c93",
+     "durationSeconds": 1049.81
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 19147839,
+     "sha256": "d18b33c245a1a042ee31cc8555890f6f1749a3e1054dfb9ea3dc0f63532532d5",
+     "durationSeconds": 1049.813
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11513502,
+     "sha256": "761cc52d2d628271e82182a5edc3fe4cc9c36e07470fbefc53f063979bf5da30",
+     "durationSeconds": 1049.813
+    }
+   },
+   "arVtt": "ep01.ar.vtt",
+   "arVttBytes": 21213,
+   "arVttSha256": "a84823f74e431d9b63c889ef057dacf47503ea30fe167162f754686cc82c04fd",
+   "lines": 219,
+   "folder": "ep01"
+  },
+  {
+   "id": "fr-a1-ep02",
+   "order": 2,
+   "durationSeconds": 1037.14,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 22885513,
+     "sha256": "674f7bc9c39e53351734d868751e3b63c4819ec6b1a9dd4376a8c68c640cc8e9",
+     "durationSeconds": 1037.14
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 18488516,
+     "sha256": "32120cc6f120029277b7a1c0872b58c8313b3d49495d4345f00486a13a5c7fa2",
+     "durationSeconds": 1037.141
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11201478,
+     "sha256": "f2da3bf3e5d602c11bf24e5380c383e5acbebd75a51b34567a04e53bd2fc5b6a",
+     "durationSeconds": 1037.141
+    }
+   },
+   "arVtt": "ep02.ar.vtt",
+   "arVttBytes": 20601,
+   "arVttSha256": "589e0e9c112c598ec6dba653a73a82a694d95ec96971df364453885bb8b90084",
+   "lines": 225,
+   "folder": "ep02"
+  },
+  {
+   "id": "fr-a1-ep03",
+   "order": 3,
+   "durationSeconds": 1065.75,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 23262243,
+     "sha256": "6816610b4723c70488f9324afc40df928166806887b2f6c9794edad04b657c58",
+     "durationSeconds": 1065.75
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 18829269,
+     "sha256": "bddeadc5e0a30c9a7aa7b0a644905fb4ccd08b9cd45b8dc87c6c4d2a15ee3cbb",
+     "durationSeconds": 1065.771
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11459760,
+     "sha256": "2d4799b809a467b19d97faef94ecfb4fb8944fd5e8cc7dd79ecd00bb536c29a6",
+     "durationSeconds": 1065.771
+    }
+   },
+   "arVtt": "ep03.ar.vtt",
+   "arVttBytes": 21759,
+   "arVttSha256": "463e55466f25051ad0060b5b924a921d5b50fb319a74e9cce878fd35f70dd35d",
+   "lines": 236,
+   "folder": "ep03"
+  },
+  {
+   "id": "fr-a1-ep04",
+   "order": 4,
+   "durationSeconds": 1167.25,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25550061,
+     "sha256": "a9adae06a4c08bc3d1b904a4f5da7ab1de9fec3930b7b6dcafa62f13f254cc39",
+     "durationSeconds": 1167.25
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20634555,
+     "sha256": "a9cdb44e0f9ec7f49acdd10b610ea7335166de5fc8b2257822641440d8a0a4fd",
+     "durationSeconds": 1167.275
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12595972,
+     "sha256": "52aaf4a5564b1657b585ec3f1170f9efe5723ecd0c9fec20cd20ca6a0f12d12d",
+     "durationSeconds": 1167.275
+    }
+   },
+   "arVtt": "ep04.ar.vtt",
+   "arVttBytes": 23232,
+   "arVttSha256": "f3ec0b3ba39d5584a6ab0467d40419de936316add75a21fba624d22809101ea4",
+   "lines": 247,
+   "folder": "ep04"
+  },
+  {
+   "id": "fr-a1-ep05",
+   "order": 5,
+   "durationSeconds": 1163.6,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25671651,
+     "sha256": "fe7519053d318ea5b5e37e6c128ad32fdc8d39d41b86dc722bef0947459cdb28",
+     "durationSeconds": 1163.6
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20655932,
+     "sha256": "837802b50439e802815fd2070881af94992c4f1e2bdb35f2c156a37e3e32b156",
+     "durationSeconds": 1163.605
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12581403,
+     "sha256": "878a0d4e54b7a11a29fbeb0c76464daa0703bed14f4cce77ef1b41e942e46d29",
+     "durationSeconds": 1163.605
+    }
+   },
+   "arVtt": "ep05.ar.vtt",
+   "arVttBytes": 22948,
+   "arVttSha256": "135e5cffae416dc363a3d8cf30bc62b1cb7cdb6fe1dcdd75c8f19a57d06f7395",
+   "lines": 244,
+   "folder": "ep05"
+  },
+  {
+   "id": "fr-a1-ep06",
+   "order": 6,
+   "durationSeconds": 1172.04,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 24995576,
+     "sha256": "edc0a7fb1e92651309da5ab9414bf40266f42d698a701d257e309a41e09ef678",
+     "durationSeconds": 1172.04
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20379878,
+     "sha256": "5aa537caad3bb5bf59ac839edd284641deda70a0cacbeaaa603a994e58d704b6",
+     "durationSeconds": 1172.053
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12490247,
+     "sha256": "9f8e110bb9ffa1454727b885137f6cfc9a4c59795d8458d664f6b69d64692afc",
+     "durationSeconds": 1172.053
+    }
+   },
+   "arVtt": "ep06.ar.vtt",
+   "arVttBytes": 23334,
+   "arVttSha256": "d71588e6133729717c5b190d88159c95d569a2e49b996582713b16e294a023b2",
+   "lines": 256,
+   "folder": "ep06"
+  },
+  {
+   "id": "fr-a1-ep07",
+   "order": 7,
+   "durationSeconds": 1158.25,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25546218,
+     "sha256": "1893ac46ce6423d9376339cafab5c80c4c39c00e02bd577def5f881b529796f7",
+     "durationSeconds": 1158.25
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20558517,
+     "sha256": "a9438142697fdcd1937efd05c52350eb2a24a9cc38e840e2af13863a6eac200f",
+     "durationSeconds": 1158.272
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12486554,
+     "sha256": "ef20efb761c2ea74799788fc39b9c732a0e0746a24a1bff4e6cf16ffea832d43",
+     "durationSeconds": 1158.272
+    }
+   },
+   "arVtt": "ep07.ar.vtt",
+   "arVttBytes": 23440,
+   "arVttSha256": "e5749d6f0c77515dc74b2701568daa10ccfd13fa854ab4aa8ad5390a4763501f",
+   "lines": 259,
+   "folder": "ep07"
+  },
+  {
+   "id": "fr-a1-ep08",
+   "order": 8,
+   "durationSeconds": 1167.08,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25167327,
+     "sha256": "a72bd27585b0cd1882c191e260e6f35d4df474d904aa2ce1781299d64ebf95ae",
+     "durationSeconds": 1167.08
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20411355,
+     "sha256": "e655812962ce50e404edf8bfdd9547511df4c1f2708a26ea7c589c818a475156",
+     "durationSeconds": 1167.104
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12442327,
+     "sha256": "c5b8fde4572ca0fb59655e32ab6f2698f7f0deb8e3154a15948a2ae382937822",
+     "durationSeconds": 1167.104
+    }
+   },
+   "arVtt": "ep08.ar.vtt",
+   "arVttBytes": 24016,
+   "arVttSha256": "400beff03e519cfa72ea065ee9d7cfe07bbd55588446c5016b5d0a08ce4505ff",
+   "lines": 260,
+   "folder": "ep08"
+  },
+  {
+   "id": "fr-a1-ep09",
+   "order": 9,
+   "durationSeconds": 932.733,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 20803051,
+     "sha256": "7bde93870acca5ea8a73b46ff90390677f3b904e051bbc01fd01e9683782c605",
+     "durationSeconds": 932.733
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 16714524,
+     "sha256": "0e4774851be7ed4fb29bffeb368a2fd4872e7f2c8f01294821b8098dfae7507d",
+     "durationSeconds": 932.733
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 10077166,
+     "sha256": "26720bdd7b0c36c57be500e7ade8cad964fc3d9ef21021312c13e4326be1eb50",
+     "durationSeconds": 932.733
+    }
+   },
+   "arVtt": "ep09.ar.vtt",
+   "arVttBytes": 20482,
+   "arVttSha256": "5e8fd179fa5a9d08336c2acf25ea33751baaa07b870db3dcebf197a8ddbd9db0",
+   "lines": 208,
+   "folder": "ep09"
+  },
+  {
+   "id": "fr-a1-ep10",
+   "order": 10,
+   "durationSeconds": 954.25,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 21687902,
+     "sha256": "2c1d17b1025a128ddb3b59b6c024172ff389cf7f213e3a3c996ef3dc01a14939",
+     "durationSeconds": 954.25
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 17252679,
+     "sha256": "d2e512b67beb252878ff5fabd65633ffea147d1a29f19f01df5b5c0628873fd9",
+     "durationSeconds": 954.283
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 10392873,
+     "sha256": "9bd4fc321bc3887b426a160fba9bb0b4b1978861f81859853bb49c93845cf44d",
+     "durationSeconds": 954.283
+    }
+   },
+   "arVtt": "ep10.ar.vtt",
+   "arVttBytes": 20269,
+   "arVttSha256": "305b143389553060086b8ca6dc2e93049bf755a530493e9807a0f5abaa0c9696",
+   "lines": 221,
+   "folder": "ep10"
+  },
+  {
+   "id": "fr-a1-ep11",
+   "order": 11,
+   "durationSeconds": 1173.005,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25628025,
+     "sha256": "edb4997ab95cdde884547f3fbe3a54e69286cd51a6b398cf30dc42b2b1d876e2",
+     "durationSeconds": 1173.005
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20185677,
+     "sha256": "4d9f36e19d67427d9ab2416e39f8e04f243bef54d63ca94ffc14016c34a0d0e5",
+     "durationSeconds": 1173.005
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11880763,
+     "sha256": "ddfb7d0470cab7892a27ca81cfb2dd0c541a09d729c18f0ced320d58d0c7b0c7",
+     "durationSeconds": 1173.005
+    }
+   },
+   "arVtt": "ep11.ar.vtt",
+   "arVttBytes": 23287,
+   "arVttSha256": "83e795601687492058ca695bfb0ea14f7a832dcfedfacc49e01d7edba138cdcf",
+   "lines": 229,
+   "folder": "ep11"
+  },
+  {
+   "id": "fr-a1-ep12",
+   "order": 12,
+   "durationSeconds": 1186.63,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 26149401,
+     "sha256": "ed3682015d291177976ecb4cb69384157fed58deba7c3f450a2c634b39a74309",
+     "durationSeconds": 1186.63
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 20570692,
+     "sha256": "3a4b84597462c7651ac6d277c29bf60fe27fc00efc22da8a679fe52bacf8afd2",
+     "durationSeconds": 1186.645
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12111098,
+     "sha256": "8326d3f3155479f4e553a516115bf761ef3028ced38bc7e900ef6964b214eb26",
+     "durationSeconds": 1186.645
+    }
+   },
+   "arVtt": "ep12.ar.vtt",
+   "arVttBytes": 23305,
+   "arVttSha256": "3341576b1f6e7be82af38765ef12ad6c059f9494464795c1d3cd238569e68c65",
+   "lines": 229,
+   "folder": "ep12"
+  },
+  {
+   "id": "fr-a1-ep13",
+   "order": 13,
+   "durationSeconds": 1174.03,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 33718357,
+     "sha256": "77da0d16ce4b274815634636f4235004c3dac738636f723e67c47b38252ab4d6",
+     "durationSeconds": 1174.03
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 23565871,
+     "sha256": "6ca8ee7d2b56e9edf177d492ab492c2c9adfdae91e688b4abdc98ec5fc323e49",
+     "durationSeconds": 1174.059
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 13060060,
+     "sha256": "5f71e3e5b86558ecb283c55fb5e2b1cf513e62c0960d67a8215deeecd6b25747",
+     "durationSeconds": 1174.059
+    }
+   },
+   "arVtt": "ep13.ar.vtt",
+   "arVttBytes": 22364,
+   "arVttSha256": "7815695c83750e920ce0a177fc3216800e728d1f15419a711338b8a8e7c45145",
+   "lines": 229,
+   "folder": "ep13"
+  },
+  {
+   "id": "fr-a1-ep14",
+   "order": 14,
+   "durationSeconds": 1155.8,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25249879,
+     "sha256": "803866117966d0d2a59dd0434391d6c3555d3ea5a9015ff87f6a78cac5cdc1ea",
+     "durationSeconds": 1155.8
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 19895411,
+     "sha256": "aa7877366077c72048ad46f2de002361967b816edb02f443ef7d10f551eeff59",
+     "durationSeconds": 1155.84
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11758623,
+     "sha256": "889f0267b1679f4de97c4e9bd60c2320daffffb51f7fdb8e7e4b10af87f1538b",
+     "durationSeconds": 1155.84
+    }
+   },
+   "arVtt": "ep14.ar.vtt",
+   "arVttBytes": 22508,
+   "arVttSha256": "8a01453e273c27d4cba2d733860b0fb8640753ded5585b99938253519f870dd9",
+   "lines": 228,
+   "folder": "ep14"
+  },
+  {
+   "id": "fr-a1-ep15",
+   "order": 15,
+   "durationSeconds": 1126.5,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 31948702,
+     "sha256": "d9a751e0278b9debe2cfd39fa3a59d5e85dad9d862ac517f296b480dda9a494f",
+     "durationSeconds": 1126.5
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 22555413,
+     "sha256": "d7b3dcf6367b9459aed79894ac9d3189cec2b0327f55400202be8e4ca3064544",
+     "durationSeconds": 1126.528
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12668966,
+     "sha256": "fda0ffabc6a3ae9cf939f45efcfac7905ba11ffa2d20c30b31edee5cedad7421",
+     "durationSeconds": 1126.528
+    }
+   },
+   "arVtt": "ep15.ar.vtt",
+   "arVttBytes": 20323,
+   "arVttSha256": "2d30bdaeb1e6b688847a536b6152126ae1c1ab29aedc8e615cd6dbb8eeabdbf8",
+   "lines": 214,
+   "folder": "ep15"
+  },
+  {
+   "id": "fr-a1-ep16",
+   "order": 16,
+   "durationSeconds": 1116.8,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 24038262,
+     "sha256": "f41496aa6c54f8e36fcb6b79387a754e5dbe82673be7c310dfc6937f7891d5e5",
+     "durationSeconds": 1116.8
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 18984747,
+     "sha256": "20c7b45fb38c1f38823cee840e49989012978b6eed505bb819f9188c48764f52",
+     "durationSeconds": 1116.8
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11312743,
+     "sha256": "b1f7d0435672a30a6c247a79040b43e8fce4736acc17bc776ff4ff7b88e47173",
+     "durationSeconds": 1116.8
+    }
+   },
+   "arVtt": "ep16.ar.vtt",
+   "arVttBytes": 21587,
+   "arVttSha256": "05ea1d7913c820a62c6b855fe8978c6ebbe177b0bdabd2e6226a41044913478c",
+   "lines": 223,
+   "folder": "ep16"
+  },
+  {
+   "id": "fr-a1-ep17",
+   "order": 17,
+   "durationSeconds": 1134.59,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 32610488,
+     "sha256": "903475df7a3b26c13c987544db5b79e96a7e5972a4e062e149dc3599257b9b11",
+     "durationSeconds": 1134.59
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 22854490,
+     "sha256": "5f9ee10ce49861e9e329714683a5736375675b687954272f2a7af96a6bdd2e2c",
+     "durationSeconds": 1134.592
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12759861,
+     "sha256": "8315e95f708bb75c55d78b5b7b42d7c4cdeea7707cf51d324ae5b0946fe58b5e",
+     "durationSeconds": 1134.592
+    }
+   },
+   "arVtt": "ep17.ar.vtt",
+   "arVttBytes": 21297,
+   "arVttSha256": "bb29cd2585d66a899d9f7dd0fc4dcd01c460be057bc71e23b517e1c4c8b44d5f",
+   "lines": 214,
+   "folder": "ep17"
+  },
+  {
+   "id": "fr-a1-ep18",
+   "order": 18,
+   "durationSeconds": 1095.83,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 24103145,
+     "sha256": "836ab1747be3d209333ef30274f7575ad47b8b6b08978bffc6ef715f436ab2e5",
+     "durationSeconds": 1095.83
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 18959116,
+     "sha256": "e5590325ecdeed2f85710e73e66d4c421576b2323386f6d042e0e462935309dc",
+     "durationSeconds": 1095.851
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11114777,
+     "sha256": "bd0cdc0b4bbc53a4b34643c4f01ce3a0f5cbc13e08b40fc259fa128632d59e1b",
+     "durationSeconds": 1095.851
+    }
+   },
+   "arVtt": "ep18.ar.vtt",
+   "arVttBytes": 20860,
+   "arVttSha256": "56ceeedda0b654835d482a2a41e0fccc2096e382bf6505f108c207219d8e99af",
+   "lines": 208,
+   "folder": "ep18"
+  },
+  {
+   "id": "fr-a1-ep19",
+   "order": 19,
+   "durationSeconds": 1087.25,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 30782618,
+     "sha256": "6b865cf5a88ad08d41925a2cc02b2e8590c1e1dc2fea7063f04b443e7bbca684",
+     "durationSeconds": 1087.25
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 21718051,
+     "sha256": "8a0a594bf7f4ed06712c9757c58644291889e441759a2fbbfd124fce951a3c2c",
+     "durationSeconds": 1087.275
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 12200987,
+     "sha256": "fc5dd055ae704a9d4fc9cf98a0098f5a07de735d8c6424f56884a6b58539089f",
+     "durationSeconds": 1087.275
+    }
+   },
+   "arVtt": "ep19.ar.vtt",
+   "arVttBytes": 21122,
+   "arVttSha256": "75651c7ad462237dd7a33904748f83c6bb14dd32119fd1b2436f08879ee8cf11",
+   "lines": 214,
+   "folder": "ep19"
+  },
+  {
+   "id": "fr-a1-ep20",
+   "order": 20,
+   "durationSeconds": 1172.17,
+   "renditions": {
+    "720p": {
+     "file": "720.mp4",
+     "bytes": 25314751,
+     "sha256": "56fdab51b04d08e010a248b68763a987db322ed644d3a2377e517468e1666297",
+     "durationSeconds": 1172.17
+    },
+    "480p": {
+     "file": "480.mp4",
+     "bytes": 19926111,
+     "sha256": "6a157d1079761cae2b4bef527dd3c00d66437f834fac94f975ce1e6eb3496e47",
+     "durationSeconds": 1172.181
+    },
+    "240p": {
+     "file": "240.mp4",
+     "bytes": 11840818,
+     "sha256": "eb087ca2548996ae06f66856b7ae62a1eb3b0d10e0a492648a45d77a0ee9e82a",
+     "durationSeconds": 1172.181
+    }
+   },
+   "arVtt": "ep20.ar.vtt",
+   "arVttBytes": 21261,
+   "arVttSha256": "e38390f07272a21791f94888978e03c062110c2bf3d974fd5422cfb15cb25eb4",
+   "lines": 206,
+   "folder": "ep20"
+  }
+ ]
+}

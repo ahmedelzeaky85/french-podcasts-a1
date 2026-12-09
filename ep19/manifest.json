@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep19",
+ "order": 19,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Une lettre à un ami",
+ "titleAr": "خطاب لصاحبي",
+ "durationSeconds": 1087.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 30782618,
+   "sha256": "6b865cf5a88ad08d41925a2cc02b2e8590c1e1dc2fea7063f04b443e7bbca684",
+   "durationSeconds": 1087.25
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21718051,
+   "sha256": "8a0a594bf7f4ed06712c9757c58644291889e441759a2fbbfd124fce951a3c2c",
+   "durationSeconds": 1087.275
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12200987,
+   "sha256": "fc5dd055ae704a9d4fc9cf98a0098f5a07de735d8c6424f56884a6b58539089f",
+   "durationSeconds": 1087.275
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "95f80940",
+  "prefix": "fr-a1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 21122,
+ "arVttSha256": "75651c7ad462237dd7a33904748f83c6bb14dd32119fd1b2436f08879ee8cf11",
+ "arabicLatinLines": []
+}

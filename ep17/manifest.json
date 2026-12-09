@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep17",
+ "order": 17,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Les saisons en Égypte",
+ "titleAr": "الفصول في مصر",
+ "durationSeconds": 1134.59,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32610488,
+   "sha256": "903475df7a3b26c13c987544db5b79e96a7e5972a4e062e149dc3599257b9b11",
+   "durationSeconds": 1134.59
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22854490,
+   "sha256": "5f9ee10ce49861e9e329714683a5736375675b687954272f2a7af96a6bdd2e2c",
+   "durationSeconds": 1134.592
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12759861,
+   "sha256": "8315e95f708bb75c55d78b5b7b42d7c4cdeea7707cf51d324ae5b0946fe58b5e",
+   "durationSeconds": 1134.592
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "1b3f2f7b",
+  "prefix": "fr-a1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 21297,
+ "arVttSha256": "bb29cd2585d66a899d9f7dd0fc4dcd01c460be057bc71e23b517e1c4c8b44d5f",
+ "arabicLatinLines": []
+}
