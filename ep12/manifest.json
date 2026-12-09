@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep12",
+ "order": 12,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Ma ville : Le Caire",
+ "titleAr": "مدينتي: القاهرة",
+ "durationSeconds": 1186.63,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 26149401,
+   "sha256": "ed3682015d291177976ecb4cb69384157fed58deba7c3f450a2c634b39a74309",
+   "durationSeconds": 1186.63
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20570692,
+   "sha256": "3a4b84597462c7651ac6d277c29bf60fe27fc00efc22da8a679fe52bacf8afd2",
+   "durationSeconds": 1186.645
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12111098,
+   "sha256": "8326d3f3155479f4e553a516115bf761ef3028ced38bc7e900ef6964b214eb26",
+   "durationSeconds": 1186.645
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 229,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 229,
+  "ver": "db8336dd",
+  "prefix": "fr-a1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 23305,
+ "arVttSha256": "3341576b1f6e7be82af38765ef12ad6c059f9494464795c1d3cd238569e68c65",
+ "arabicLatinLines": []
+}

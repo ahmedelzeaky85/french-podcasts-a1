@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep14",
+ "order": 14,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "La nourriture que j'aime",
+ "titleAr": "الأكل اللي بحبه",
+ "durationSeconds": 1155.8,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25249879,
+   "sha256": "803866117966d0d2a59dd0434391d6c3555d3ea5a9015ff87f6a78cac5cdc1ea",
+   "durationSeconds": 1155.8
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19895411,
+   "sha256": "aa7877366077c72048ad46f2de002361967b816edb02f443ef7d10f551eeff59",
+   "durationSeconds": 1155.84
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11758623,
+   "sha256": "889f0267b1679f4de97c4e9bd60c2320daffffb51f7fdb8e7e4b10af87f1538b",
+   "durationSeconds": 1155.84
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 228,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "b3dbea4b",
+  "prefix": "fr-a1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 22508,
+ "arVttSha256": "8a01453e273c27d4cba2d733860b0fb8640753ded5585b99938253519f870dd9",
+ "arabicLatinLines": []
+}

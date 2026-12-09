@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep13",
+ "order": 13,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Un voyage à Alexandrie",
+ "titleAr": "سفرة إسكندرية",
+ "durationSeconds": 1174.03,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33718357,
+   "sha256": "77da0d16ce4b274815634636f4235004c3dac738636f723e67c47b38252ab4d6",
+   "durationSeconds": 1174.03
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23565871,
+   "sha256": "6ca8ee7d2b56e9edf177d492ab492c2c9adfdae91e688b4abdc98ec5fc323e49",
+   "durationSeconds": 1174.059
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13060060,
+   "sha256": "5f71e3e5b86558ecb283c55fb5e2b1cf513e62c0960d67a8215deeecd6b25747",
+   "durationSeconds": 1174.059
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 229,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 229,
+  "ver": "8e78f047",
+  "prefix": "fr-a1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 22364,
+ "arVttSha256": "7815695c83750e920ce0a177fc3216800e728d1f15419a711338b8a8e7c45145",
+ "arabicLatinLines": []
+}

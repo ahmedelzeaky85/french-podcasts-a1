@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep15",
+ "order": 15,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Mon meilleur ami",
+ "titleAr": "أعز صاحب عندي",
+ "durationSeconds": 1126.5,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 31948702,
+   "sha256": "d9a751e0278b9debe2cfd39fa3a59d5e85dad9d862ac517f296b480dda9a494f",
+   "durationSeconds": 1126.5
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22555413,
+   "sha256": "d7b3dcf6367b9459aed79894ac9d3189cec2b0327f55400202be8e4ca3064544",
+   "durationSeconds": 1126.528
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12668966,
+   "sha256": "fda0ffabc6a3ae9cf939f45efcfac7905ba11ffa2d20c30b31edee5cedad7421",
+   "durationSeconds": 1126.528
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 214,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 214,
+  "ver": "351c655d",
+  "prefix": "fr-a1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 20323,
+ "arVttSha256": "2d30bdaeb1e6b688847a536b6152126ae1c1ab29aedc8e615cd6dbb8eeabdbf8",
+ "arabicLatinLines": []
+}

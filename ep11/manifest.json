@@ -1,0 +1,44 @@
+{
+ "id": "fr-a1-ep11",
+ "order": 11,
+ "level": "A1",
+ "language": "fr",
+ "titleFr": "Ma routine du matin",
+ "titleAr": "روتيني الصباحي",
+ "durationSeconds": 1173.005,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25628025,
+   "sha256": "edb4997ab95cdde884547f3fbe3a54e69286cd51a6b398cf30dc42b2b1d876e2",
+   "durationSeconds": 1173.005
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20185677,
+   "sha256": "4d9f36e19d67427d9ab2416e39f8e04f243bef54d63ca94ffc14016c34a0d0e5",
+   "durationSeconds": 1173.005
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11880763,
+   "sha256": "ddfb7d0470cab7892a27ca81cfb2dd0c541a09d729c18f0ced320d58d0c7b0c7",
+   "durationSeconds": 1173.005
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 229,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-a1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 229,
+  "ver": "242d76ff",
+  "prefix": "fr-a1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 23287,
+ "arVttSha256": "83e795601687492058ca695bfb0ea14f7a832dcfedfacc49e01d7edba138cdcf",
+ "arabicLatinLines": []
+}
